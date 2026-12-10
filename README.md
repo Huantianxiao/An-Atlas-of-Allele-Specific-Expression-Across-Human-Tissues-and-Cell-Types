@@ -351,19 +351,6 @@ Panel B plots dispersion against the number of informative heterozygotes.
 Both panels show autosomes and X-linked SNPs separately, with logarithmic
 horizontal axes.
 
-### QQ diagnostics
-
-`R/qq_diagnostics.R` reproduces the supplied QQ diagnostics for a single
-tissue. Run it on population- or individual-mode model output. It uses raw
-P values and displays the genomic inflation factor in each panel. For
-population results, it plots the pASE and Dip P values on separate pages.
-For individual results, it plots the beta-binomial iASE P values.
-
-```bash
-Rscript R/qq_diagnostics.R population topmed_blood_adjusted.tsv blood_population_qq.pdf
-Rscript R/qq_diagnostics.R individual individual_adjusted.tsv blood_individual_qq.pdf
-```
-
 ## Supplementary Figure 3
 
 `R/supplementary_figure_3.R` reuses the Figure 3B scatter-plot code for
