@@ -1,0 +1,6 @@
+source("R/poe_common.R")
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) != 2L) stop("Usage: Rscript R/poe_model.R counts.tsv observed.tsv")
+if (!requireNamespace("VGAM", quietly = TRUE)) stop("Install the VGAM R package.")
+fit <- fit_poe(read_poe_counts(args[1]), minimum = 20L)
+write_tsv(fit, args[2])
